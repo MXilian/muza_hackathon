@@ -175,7 +175,7 @@ ____
 
 1. Клонирование репозитория
 ```
- git clone https://github.com/your-repo/muza-bot.git
+ git clone git@github.com:MXilian/muza_hackathon.git
  cd muza-bot
 ```
 
